@@ -1,139 +1,113 @@
-# Hissah Alyaseen Portfolio - Assignment 3
+# Assignment 4 – Personal Portfolio Website
 
-## Project Description
+**Student:** Hissah Alyaseen  
+**Student ID:** 202346610  
+**Course:** SWE 363 – Web Engineering  
+**University:** King Fahd University of Petroleum and Minerals (KFUPM)
 
-This project is an advanced interactive personal portfolio website built using HTML, CSS, and JavaScript.
+## 1. Project Overview
 
-It builds on Assignments 1 and 2 by adding external API integration, advanced JavaScript logic, state management, improved form validation, performance improvements, and better documentation.
+This project is my personal portfolio website, developed as part of SWE 363. It presents my background, projects, technical interests, and public GitHub repositories.
 
-## Features
+Assignment 4 builds on my previous portfolio assignments, with a focus on professional design, responsive layout, interactive features, and user experience.
 
-- About Me section
-- Projects section with interactive Show Details / Hide Details buttons
-- GitHub REST API integration
-- Dynamic display of public GitHub repositories
-- Filter repositories by programming language
-- Sort repositories by recently updated, name, or number of stars
-- Dark / Light mode
-- Theme preference saved using `localStorage`
-- Contact form with multiple validation rules
-- Success and error feedback messages
-- API error handling with user-friendly messages
-- Responsive design for desktop, tablet, and mobile
-- Hover animations and smooth transitions
-- Lazy loading for project images
-- Deferred JavaScript loading for better performance
+**Live Website:**  
+https://hissahalyaseen.github.io/202346610-hissahalyaseen-assignment4/
 
-## Projects
+**GitHub Repository:**  
+https://github.com/HissahAlyaseen/202346610-hissahalyaseen-assignment4
 
-### Hello Web App
+## 2. Main Features
 
-A simple web application built using Node.js and Express. It helped me practice basic web development concepts and server-side development.
+- **Responsive Design:** The layout adapts to different screen sizes.
+- **Dark Mode:** Users can change the website theme, and their preference is saved using localStorage.
+- **Dynamic Greeting:** A greeting changes based on the time of day.
+- **Interactive Project Details:** Show Details and Hide Details buttons display additional project information.
+- **Explore My Interests:** Visitors can select Cybersecurity, Networking, or Web Development to explore my technical interests.
+- **GitHub API Integration:** Public repositories are retrieved from my GitHub profile.
+- **Filtering and Sorting:** Visitors can filter repositories by programming language and sort them by name, stars, or recent updates.
+- **Contact Form Validation:** The form checks user input and displays helpful feedback.
+- **Error Handling:** The GitHub section displays an error message and retry option if repository data cannot be loaded.
 
-### Recipe Sharing Platform
+## 3. Technologies Used
 
-An in-progress recipe-sharing platform designed for users with dietary restrictions such as halal, vegan, gluten-free, and food allergies.
+- HTML5 – Website structure
+- CSS3 – Styling, layouts, and responsive design
+- JavaScript – Dynamic content and interactions
+- GitHub REST API – Repository information
+- localStorage – Theme preference
+- Git and GitHub – Version control
+- GitHub Pages – Website deployment
 
-## GitHub API Integration
+## 4. How to Run the Project Locally
 
-The portfolio uses the GitHub REST API to fetch and display my public repositories dynamically.
+**Option 1: Download the project**
 
-The repository section displays:
+1. Open the GitHub repository.
+2. Click **Code**, then **Download ZIP**.
+3. Extract the downloaded folder.
+4. Open `index.html` in a web browser.
 
-- Repository name
-- Description
-- Programming language
-- Number of stars
-- Last updated date
-- Repository link
+**Option 2: Clone the repository**
 
-If the API request fails, the website displays a user-friendly error message.
+```bash
+git clone https://github.com/HissahAlyaseen/202346610-hissahalyaseen-assignment4.git
+cd 202346610-hissahalyaseen-assignment4
+```
 
-## Complex Logic
+Then open `index.html` in a browser.
 
-The GitHub repositories can be filtered by programming language and sorted using different rules.
+An internet connection is needed to load public repositories from the GitHub API.
 
-The contact form also uses multiple validation conditions before accepting a submission.
+## 5. How to Use the Website
 
-## State Management
+Use the navigation menu to move between sections. Visit Featured Projects and select **Show Details** to read more about each project.
 
-The website includes a Dark / Light mode feature.
+In Explore My Interests, select a topic to update the displayed information.
 
-The selected theme is stored using `localStorage`, so the user's preference remains saved after refreshing or reopening the page.
+In My GitHub Repositories, use the dropdown menus to filter and sort projects.
 
-## Performance Improvements
+Use the Dark Mode button to change the website appearance.
 
-Performance was improved by:
+The Contact Me form demonstrates client-side validation only. **It does not send messages or store submissions on a server.**
 
-- Using `defer` when loading JavaScript
-- Using lazy loading for project images
-- Organizing JavaScript into reusable functions
-- Avoiding unnecessary repeated code
-- Keeping the project structure simple and organized
-
-## Technologies Used
-
-- HTML
-- CSS
-- JavaScript
-- GitHub REST API
-- Web Storage API (`localStorage`)
-
-## Project Structure
+## 6. Project Structure
 
 ```text
-202346610-hissahalyaseen-assignment3/
+202346610-hissahalyaseen-assignment4/
 ├── index.html
-├── README.md
 ├── css/
 │   └── styles.css
 ├── js/
 │   └── script.js
 ├── assets/
 │   └── images/
-└── docs/
-    ├── ai-usage-report.md
-    └── technical-documentation.md
+├── docs/
+│   ├── technical-documentation.md
+│   └── ai-usage-report.md
+└── README.md
 ```
 
-## How to Run
+## 7. Innovation
 
-1. Clone or download the repository.
-2. Open the project folder.
-3. Open `index.html` in a web browser.
-4. Make sure an internet connection is available so the GitHub API can load repository data.
-5. Test the GitHub filter and sort controls.
-6. Test Dark / Light mode and refresh the page to verify that the selected theme remains saved.
-7. Test the Show Details / Hide Details buttons.
-8. Test the contact form with invalid and valid input.
+The **Explore My Interests** feature is a personal interactive section developed for Assignment 4. Instead of displaying my interests as static text, visitors can select a technical field and explore related information dynamically.
 
-## Testing
+The updated visual design also introduces a more professional layout and clearer organization.
 
-The website was tested by:
+## 8. AI Usage
 
-- Confirming that GitHub repositories load successfully
-- Filtering repositories by programming language
-- Sorting repositories using different options
-- Testing Dark / Light mode
-- Refreshing the page to confirm that the theme is saved
-- Testing Show Details / Hide Details buttons
-- Submitting the contact form with empty fields
-- Testing invalid email input
-- Testing short messages
-- Testing valid form input
-- Resizing the browser to check responsive design
+I used **ChatGPT (GPT-6)** to assist with reviewing requirements, generating and improving code, debugging design issues, and preparing documentation.
 
-## AI Usage
+I reviewed the suggestions, integrated the code into my project, and checked the website after deployment. A detailed explanation of AI assistance is provided in `docs/ai-usage-report.md`.
 
-ChatGPT (GPT-5.6 Sol) was used to assist with requirement review, GitHub API integration, JavaScript logic, state management, debugging, CSS improvements, and documentation.
+## 9. Limitations and Future Improvements
 
-All AI-assisted work was reviewed, tested, understood, and modified before being included in the project.
+The contact form currently performs validation without sending messages. A future improvement would be to connect it to a secure backend service.
 
-Detailed AI usage is documented in:
+Other possible improvements include adding more projects, expanding the interests section, and further accessibility and performance testing.
 
-- [AI Usage Report](docs/ai-usage-report.md)
+## 10. Author
 
-## Documentation
-
-- [AI Usage Report](docs/ai-usage-report.md)
-- [Technical Documentation](docs/technical-documentation.md)
+**Hissah Alyaseen**  
+Computer Science Student  
+King Fahd University of Petroleum and Minerals
