@@ -1,191 +1,467 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hissah Alyaseen personal portfolio">
+    <meta name="description"
+          content="Personal portfolio of Hissah Alyaseen, a Computer Science student at KFUPM.">
+
     <title>Hissah Alyaseen | Portfolio</title>
 
     <link rel="stylesheet" href="css/styles.css">
-
-    <!-- defer improves loading performance -->
     <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-    <header>
-        <div class="header-content">
-            <div>
-                <h1>Hissah Alyaseen</h1>
-                <p>Computer Science Student @ KFUPM</p>
-            </div>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-            <button id="theme-toggle" type="button">
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="#home">
+                <span class="brand-mark">H.</span>
+                <span>Hissah Alyaseen</span>
+            </a>
+
+            <nav aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#interests">Interests</a>
+                <a href="#github-projects">GitHub</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button id="theme-toggle" type="button"
+                    aria-label="Switch to dark mode">
                 🌙 Dark Mode
             </button>
-        </div>
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#github-projects">GitHub</a>
-            <a href="#contact">Contact</a>
-        </nav>
+        </div>
     </header>
 
-    <main>
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-layout">
+
+                <div class="hero-content">
+                    <span class="eyebrow">
+                        COMPUTER SCIENCE @ KFUPM
+                    </span>
+
+                    <h1>
+                        Hello, I'm <span>Hissah.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        A Computer Science student passionate about
+                        exploring technology, solving problems, and
+                        building meaningful digital experiences.
+                    </p>
+
+                    <p id="greeting-text" class="greeting">
+                        Welcome to my portfolio!
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projects">
+                            Explore My Work
+                        </a>
+
+                        <a class="btn btn-outline" href="#contact">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual" aria-label="Portfolio highlight">
+                    <div class="visual-card">
+                        <div class="visual-header">
+                            <span class="visual-dot"></span>
+                            <span class="visual-dot"></span>
+                            <span class="visual-dot"></span>
+                            <span>about-me.js</span>
+                        </div>
+
+                        <div class="visual-body">
+                            <p class="code-comment">
+                                // A little about me
+                            </p>
+                            <p>
+                                <span class="code-keyword">const</span>
+                                student = {
+                            </p>
+                            <p class="code-indent">
+                                university: <span class="code-string">"KFUPM"</span>,
+                            </p>
+                            <p class="code-indent">
+                                major: <span class="code-string">"Computer Science"</span>,
+                            </p>
+                            <p class="code-indent">
+                                passion: <span class="code-string">"Technology"</span>
+                            </p>
+                            <p>};</p>
+                            <p class="code-comment">
+                                // Always learning ✨
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
 
         <!-- About -->
-        <section id="about">
-            <h2>About Me</h2>
+        <section id="about" class="section">
+            <div class="container">
 
-            <p>
-                Hello! I am Hissah Alyaseen, a Computer Science student at
-                King Fahd University of Petroleum and Minerals.
-                I am interested in technology, web development, networking,
-                cybersecurity, and learning new computer science skills.
-            </p>
+                <div class="section-heading">
+                    <span class="eyebrow">GET TO KNOW ME</span>
+                    <h2>About Me</h2>
+                    <p>
+                        My background, interests, and learning journey.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <p>
+                        I am Hissah Alyaseen, a Computer Science student
+                        at King Fahd University of Petroleum and Minerals.
+                    </p>
+
+                    <p>
+                        I enjoy exploring different areas of technology,
+                        especially cybersecurity, networking, and web
+                        development. I am continuously developing my
+                        technical skills through university coursework,
+                        hands-on projects, and new learning experiences.
+                    </p>
+
+                    <div class="about-tags">
+                        <span>Computer Science</span>
+                        <span>Problem Solving</span>
+                        <span>Continuous Learning</span>
+                    </div>
+                </div>
+
+            </div>
         </section>
 
         <!-- Projects -->
-        <section id="projects">
-            <h2>My Projects</h2>
+        <section id="projects" class="section section-alt">
+            <div class="container">
 
-            <div class="projects-grid">
-
-                <article class="project">
-                    <img
-                        src="assets/images/project1.png"
-                        alt="Hello Web App project"
-                        loading="lazy">
-
-                    <h3>Hello Web App</h3>
-
+                <div class="section-heading">
+                    <span class="eyebrow">MY WORK</span>
+                    <h2>Featured Projects</h2>
                     <p>
-                        A simple web application created using Node.js and Express.
+                        Projects that reflect my technical learning.
                     </p>
+                </div>
 
-                    <button class="details-btn" type="button">
-                        Show Details
-                    </button>
+                <div class="projects-grid">
 
-                    <p class="project-details">
-                        This project helped me practice Node.js, Express,
-                        and basic web development concepts.
-                    </p>
-                </article>
+                    <article class="project-card">
+                        <img
+                            src="assets/images/project1.png"
+                            alt="Hello Web App project preview"
+                            loading="lazy"
+                            decoding="async">
 
-                <article class="project">
-                    <img
-                        src="assets/images/project2.png"
-                        alt="Recipe Sharing Platform project"
-                        loading="lazy">
+                        <div class="project-body">
+                            <span class="project-category">
+                                WEB DEVELOPMENT
+                            </span>
 
-                    <h3>Recipe Sharing Platform</h3>
+                            <h3>Hello Web App</h3>
 
+                            <p>
+                                A simple web application created using
+                                Node.js and Express.
+                            </p>
+
+                            <button class="details-btn"
+                                    type="button"
+                                    aria-expanded="false">
+                                Show Details
+                            </button>
+
+                            <p class="project-details">
+                                This project helped me practice Node.js,
+                                Express, and basic server-side web
+                                development concepts.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img
+                            src="assets/images/project2.png"
+                            alt="Recipe Sharing Platform project preview"
+                            loading="lazy"
+                            decoding="async">
+
+                        <div class="project-body">
+                            <span class="project-category">
+                                WEB APPLICATION
+                            </span>
+
+                            <h3>Recipe Sharing Platform</h3>
+
+                            <p>
+                                A recipe-sharing platform designed for
+                                people with different dietary needs.
+                            </p>
+
+                            <button class="details-btn"
+                                    type="button"
+                                    aria-expanded="false">
+                                Show Details
+                            </button>
+
+                            <p class="project-details">
+                                The platform explores dietary filters,
+                                ingredient substitutions, saved recipes,
+                                ratings, and meal planning features.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Innovation: Interactive Interests -->
+        <section id="interests" class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">WHAT INSPIRES ME</span>
+                    <h2>Explore My Interests</h2>
                     <p>
-                        A recipe-sharing platform for users with different
-                        dietary needs.
+                        Select an area to discover what I enjoy learning.
                     </p>
+                </div>
 
-                    <button class="details-btn" type="button">
-                        Show Details
-                    </button>
+                <div class="interests-layout">
 
-                    <p class="project-details">
-                        The platform includes dietary filters, ingredient
-                        substitutions, saved recipes, ratings, and meal planning.
-                    </p>
-                </article>
+                    <div class="interest-buttons"
+                         role="group"
+                         aria-label="Choose an interest">
+
+                        <button class="interest-tab active"
+                                type="button"
+                                data-interest="cyber"
+                                aria-pressed="true"
+                                aria-controls="interest-panel">
+                            🛡️ Cybersecurity
+                        </button>
+
+                        <button class="interest-tab"
+                                type="button"
+                                data-interest="network"
+                                aria-pressed="false"
+                                aria-controls="interest-panel">
+                            🌐 Networking
+                        </button>
+
+                        <button class="interest-tab"
+                                type="button"
+                                data-interest="web"
+                                aria-pressed="false"
+                                aria-controls="interest-panel">
+                            💻 Web Development
+                        </button>
+
+                    </div>
+
+                    <div id="interest-panel"
+                         class="interest-panel"
+                         aria-live="polite">
+
+                        <span class="interest-label">
+                            CURRENT INTEREST
+                        </span>
+
+                        <h3 id="interest-title">Cybersecurity</h3>
+
+                        <p id="interest-description">
+                            I am interested in learning how to protect
+                            systems, networks, and digital information.
+                        </p>
+
+                        <h4>What I want to explore</h4>
+
+                        <ul id="interest-points">
+                            <li>System security</li>
+                            <li>Security fundamentals</li>
+                            <li>Protecting digital information</li>
+                        </ul>
+
+                    </div>
+
+                </div>
 
             </div>
         </section>
 
         <!-- GitHub API -->
-        <section id="github-projects">
+        <section id="github-projects" class="section section-alt">
+            <div class="container">
 
-            <h2>My GitHub Repositories</h2>
+                <div class="section-heading">
+                    <span class="eyebrow">LIVE FROM GITHUB</span>
+                    <h2>My GitHub Repositories</h2>
+                    <p>
+                        Explore my public repositories, loaded directly
+                        from the GitHub REST API.
+                    </p>
+                </div>
 
-            <p>
-                This section loads my public GitHub repositories using the
-                GitHub REST API.
-            </p>
+                <div class="repo-controls">
 
-            <div class="repo-controls">
+                    <div class="control-group">
+                        <label for="language-filter">
+                            Filter by language
+                        </label>
 
-                <label for="language-filter">
-                    Filter by language:
-                </label>
+                        <select id="language-filter">
+                            <option value="all">All Languages</option>
+                        </select>
+                    </div>
 
-                <select id="language-filter">
-                    <option value="all">All Languages</option>
-                </select>
+                    <div class="control-group">
+                        <label for="repo-sort">
+                            Sort repositories
+                        </label>
 
-                <label for="repo-sort">
-                    Sort repositories:
-                </label>
+                        <select id="repo-sort">
+                            <option value="updated">
+                                Recently Updated
+                            </option>
+                            <option value="name">Name</option>
+                            <option value="stars">Stars</option>
+                        </select>
+                    </div>
 
-                <select id="repo-sort">
-                    <option value="updated">Recently Updated</option>
-                    <option value="name">Name</option>
-                    <option value="stars">Stars</option>
-                </select>
+                </div>
+
+                <p id="github-status"
+                   class="github-status"
+                   role="status"
+                   aria-live="polite">
+                    Loading repositories...
+                </p>
+
+                <button id="retry-github"
+                        class="btn btn-outline"
+                        type="button"
+                        hidden>
+                    Try Again
+                </button>
+
+                <div id="github-repos" class="github-grid"></div>
 
             </div>
-
-            <p id="github-status">
-                Loading repositories...
-            </p>
-
-            <div id="github-repos" class="github-grid"></div>
-
         </section>
 
         <!-- Contact -->
-        <section id="contact">
+        <section id="contact" class="section">
+            <div class="container">
 
-            <h2>Contact Me</h2>
+                <div class="section-heading">
+                    <span class="eyebrow">GET IN TOUCH</span>
+                    <h2>Contact Me</h2>
+                    <p>
+                        Have a question or want to connect?
+                    </p>
+                </div>
 
-            <form id="contact-form" novalidate>
+                <div class="contact-layout">
 
-                <label for="name">Name:</label>
-                <input
-                    type="text"
-                    id="name"
-                    name="name">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
 
-                <label for="email">Email:</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email">
+                        <p>
+                            I enjoy connecting with people who share an
+                            interest in technology and learning.
+                        </p>
 
-                <label for="message">Message:</label>
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="5"></textarea>
+                        <a href="https://github.com/HissahAlyaseen"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Visit My GitHub Profile ↗
+                        </a>
+                    </div>
 
-                <button type="submit">
-                    Send
-                </button>
+                    <form id="contact-form" novalidate>
 
-                <p id="form-message"></p>
+                        <label for="name">Your Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            autocomplete="name">
 
-            </form>
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="name@example.com"
+                            autocomplete="email">
 
+                        <label for="message">Your Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here"></textarea>
+
+                        <button class="btn btn-primary"
+                                type="submit">
+                            Validate Message
+                        </button>
+
+                        <p class="form-note">
+                            Demo form for validation practice.
+                            Messages are not sent to a server.
+                        </p>
+
+                        <p id="form-message"
+                           role="status"
+                           aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
         </section>
 
     </main>
 
-    <footer>
-        <p>
-            © 2026 Hissah Alyaseen
-        </p>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <p>
+                © <span id="current-year">2026</span>
+                Hissah Alyaseen
+            </p>
+
+            <p>
+                Built with HTML, CSS & JavaScript
+            </p>
+
+        </div>
     </footer>
 
 </body>
-
 </html>
